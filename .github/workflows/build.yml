@@ -58,7 +58,7 @@ jobs:
           DEBIAN_FRONTEND=noninteractive sudo apt-get install -yq \
             7zip attr bc binutils bison ccache clang ffmpeg file flex libbrotli-dev libbz2-dev libelf-dev \
             libgtest-dev libprotobuf-dev libunwind-dev libpcre2-dev libssl-dev libxml2-utils \
-            libzstd-dev linux-modules-extra-$(uname -r) lld llvm lz4 protobuf-compiler rsync webp
+            libzstd-dev linux-modules-$(uname -r) lld llvm lz4 protobuf-compiler rsync webp
           sudo modprobe erofs f2fs
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
